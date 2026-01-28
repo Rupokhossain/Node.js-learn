@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "siam": "node hello.js",
-    "dev": "nodemon colors.js"
+    "dev": "node init && nodemon colors.js"
   },
   "dependencies": {
     "colors": "^1.4.0",
